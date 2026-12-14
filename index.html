@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jewellery &amp; Co. | Rings, necklaces and earrings for the modern woman</title>
+<link rel="icon" href="/favicon.png" type="image/png" sizes="48x48"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="Jewellery &amp; Co. makes rings, necklaces and earrings in gold and silver. Browse the collection or book a private fitting.">
+<meta name="theme-color" content="#151212">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Italiana&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#151212;--bg2:#1d1817;--ink:#f6efe9;--mut:#b6aaa2;--rust:#c2462a;--gold:#d9b47a}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:Montserrat,system-ui,sans-serif;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+.wrap{width:min(1200px,calc(100% - 56px));margin:0 auto}
+.serif{font-family:Italiana,'Cormorant Garamond',serif;font-weight:400}
+.top{position:absolute;top:0;left:0;right:0;z-index:10}
+.top .wrap{display:flex;align-items:center;padding:34px 0}
+.logo{font-family:'Cormorant Garamond';font-size:20px;letter-spacing:.12em}
+.nav{display:flex;gap:56px;margin-left:auto;font-size:13px;font-weight:500;letter-spacing:.12em}
+.nav a{position:relative}.nav a:after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:1px;background:var(--ink);transform:scaleX(0);transform-origin:right;transition:transform .4s}.nav a:hover:after{transform:scaleX(1);transform-origin:left}
+.bagb{margin-left:40px;font-size:13px;letter-spacing:.12em;border:1px solid rgba(255,255,255,.3);padding:9px 16px;border-radius:30px;transition:background .3s,color .3s}
+.bagb:hover{background:var(--ink);color:var(--bg)}
+@media (max-width:860px){.nav{display:none}.bagb{margin-left:auto}}
+/* hero */
+.hero{position:relative;min-height:100vh;display:grid;grid-template-columns:.85fr 1.15fr;align-items:center;overflow:hidden}
+.hero:before{content:"";position:absolute;right:-10%;top:-20%;width:70%;height:90%;background:radial-gradient(circle,rgba(150,60,40,.45),transparent 65%);filter:blur(10px);pointer-events:none}
+.arch{position:relative;align-self:end;height:82vh;margin-left:-2px;border-radius:0 260px 0 0;overflow:hidden;clip-path:inset(100% 0 0 0);animation:up 1.3s .15s cubic-bezier(.7,0,.2,1) forwards}
+.arch:before{content:"";position:absolute;inset:0;background:var(--rust);z-index:0}
+.arch img{position:relative;width:100%;height:100%;object-fit:cover;object-position:50% 20%;mix-blend-mode:normal;transform:scale(1.08);animation:zoom 2.4s .15s cubic-bezier(.2,.8,.2,1) forwards}
+@keyframes up{to{clip-path:inset(0 0 0 0)}}
+@keyframes zoom{to{transform:scale(1)}}
+.hcopy{padding:0 6vw 0 6vw;position:relative}
+.hcopy h1{font-size:clamp(64px,9vw,136px);line-height:.98;letter-spacing:-.01em}
+.hcopy h1 span{display:block;overflow:hidden}
+.hcopy h1 span i{display:block;font-style:normal;transform:translateY(105%);animation:line 1s cubic-bezier(.2,.8,.2,1) forwards}
+.hcopy h1 span:nth-child(2) i{animation-delay:.15s}
+@keyframes line{to{transform:none}}
+.hcopy p{font-family:'Cormorant Garamond';font-size:clamp(22px,2.3vw,32px);letter-spacing:.04em;margin-top:30px;max-width:520px;line-height:1.25;opacity:0;animation:fadein 1s .6s forwards}
+@keyframes fadein{to{opacity:1}}
+.cta{display:inline-block;margin-top:56px;background:var(--ink);color:#111;padding:22px 44px;border-radius:14px 14px 14px 0;font-weight:500;letter-spacing:.02em;transition:transform .3s,box-shadow .3s,border-radius .3s}
+.cta:hover{transform:translateY(-3px);box-shadow:0 20px 40px -20px rgba(255,255,255,.4);border-radius:14px}
+.cta:active{transform:translateY(1px)}
+.spark{position:absolute;right:7vw;top:20vh;width:76px;animation:spin 9s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.wave{position:absolute;left:30%;right:-5%;bottom:14vh;height:200px;pointer-events:none}
+.wave path{stroke-dasharray:1600;stroke-dashoffset:1600;animation:dr 2.6s .4s ease forwards}
+@keyframes dr{to{stroke-dashoffset:0}}
+.down{position:absolute;right:7vw;bottom:6vh;font-size:30px;animation:bob 2s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(8px)}}
+.thread{position:absolute;left:60px;top:-10px;height:190px;pointer-events:none}
+@media (max-width:900px){.hero{grid-template-columns:1fr;padding-top:110px}.arch{height:56vh;order:2;margin-top:40px;width:86%}.hcopy{padding:0 28px}.spark{top:120px;width:50px}.wave{display:none}}
+/* sections */
+section.pad{padding:130px 0}
+.lab{font-size:12px;letter-spacing:.3em;color:var(--gold);text-transform:uppercase}
+h2{font-size:clamp(44px,5.4vw,78px);line-height:1;margin-top:16px}
+.shead{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.tabs{display:flex;gap:6px;border:1px solid rgba(255,255,255,.15);border-radius:40px;padding:5px}
+.tab{padding:10px 20px;border-radius:30px;font-size:13px;letter-spacing:.06em;transition:background .3s,color .3s}
+.tab[aria-pressed=true]{background:var(--ink);color:#111}
+.tab:not([aria-pressed=true]):hover{background:rgba(255,255,255,.08)}
+.coll{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:60px}
+.item{position:relative;animation:in .6s both;cursor:pointer}
+@keyframes in{from{opacity:0;transform:translateY(20px)}}
+.item .im{aspect-ratio:4/5;overflow:hidden;border-radius:200px 200px 6px 6px;background:var(--bg2)}
+.item:nth-child(3n+2) .im{border-radius:6px}
+.item img{width:100%;height:100%;object-fit:cover;transition:transform 1s cubic-bezier(.2,.8,.2,1),filter .6s;filter:saturate(.85)}
+.item:hover img{transform:scale(1.05);filter:saturate(1)}
+.item .meta{display:flex;justify-content:space-between;align-items:baseline;margin-top:18px}
+.item h3{font-family:'Cormorant Garamond';font-weight:500;font-size:26px}
+.item small{color:var(--mut);font-size:12px;letter-spacing:.14em;text-transform:uppercase}
+.item b{font-weight:500;color:var(--gold)}
+@media (max-width:900px){.coll{grid-template-columns:1fr 1fr}}@media (max-width:560px){.coll{grid-template-columns:1fr}}
+/* about */
+.about{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
+.about p{color:var(--mut);line-height:1.9;margin-top:24px;font-size:15px}
+.nums{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:40px;border-top:1px solid rgba(255,255,255,.12);padding-top:30px}
+.nums b{font-family:Italiana;font-size:44px;display:block;color:var(--ink)}
+.nums small{color:var(--mut);font-size:12px;letter-spacing:.1em}
+.stack{position:relative;height:560px}
+.stack img{position:absolute;object-fit:cover;border-radius:4px;transition:transform .8s cubic-bezier(.2,.8,.2,1)}
+.stack .a{width:62%;height:80%;left:0;top:0}
+.stack .b{width:50%;height:56%;right:0;bottom:0;border:8px solid var(--bg)}
+.stack:hover .a{transform:translate(-10px,-10px)}.stack:hover .b{transform:translate(10px,10px)}
+@media (max-width:900px){.about{grid-template-columns:1fr}.stack{height:440px}}
+/* stores + booking */
+.book{background:var(--bg2);border-radius:0 0 0 0;padding:110px 0}
+.bk{display:grid;grid-template-columns:1fr 1fr;gap:80px}
+.stores{list-style:none;padding:0;margin-top:40px}
+.stores li{display:flex;justify-content:space-between;padding:22px 0;border-bottom:1px solid rgba(255,255,255,.12);transition:padding .3s}
+.stores li:hover{padding-left:12px}
+.stores span{color:var(--mut);font-size:14px}
+form{display:grid;gap:18px}
+.f{display:grid;gap:8px;font-size:12px;letter-spacing:.14em;color:var(--mut);text-transform:uppercase}
+.f input,.f select,.f textarea{font:inherit;font-size:16px;letter-spacing:0;text-transform:none;color:var(--ink);background:transparent;border:0;border-bottom:1px solid rgba(255,255,255,.25);padding:12px 0;outline:none;transition:border-color .3s}
+.f select option{background:var(--bg2)}
+.f input:focus,.f select:focus,.f textarea:focus{border-color:var(--gold)}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+form .cta{margin-top:14px;justify-self:start;border:0}
+@media (max-width:900px){.bk{grid-template-columns:1fr}}
+footer{padding:60px 0 40px;color:var(--mut);font-size:13px}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;border-top:1px solid rgba(255,255,255,.12);padding-top:30px}
+footer .cr{width:100%;font-size:11px;line-height:1.7;opacity:.8}
+/* modal & bag */
+dialog{border:0;padding:0;background:var(--bg2);color:var(--ink);width:min(900px,calc(100% - 32px));border-radius:6px;overflow:hidden}
+dialog::backdrop{background:rgba(0,0,0,.7);backdrop-filter:blur(4px)}
+dialog[open]{animation:pop .4s cubic-bezier(.2,.8,.2,1)}
+@keyframes pop{from{opacity:0;transform:translateY(20px) scale(.98)}}
+.md{display:grid;grid-template-columns:1fr 1fr}
+.md img{width:100%;height:100%;object-fit:cover;min-height:420px}
+.mb{padding:44px 40px;position:relative}
+.mb h3{font-family:'Cormorant Garamond';font-size:40px;font-weight:500;line-height:1.05;margin-top:10px}
+.mb p{color:var(--mut);line-height:1.8;margin-top:16px;font-size:14px}
+.mb .pr{font-size:22px;color:var(--gold);margin-top:16px}
+.metal{display:flex;gap:10px;margin-top:22px}
+.metal button{padding:9px 16px;border:1px solid rgba(255,255,255,.25);border-radius:30px;font-size:13px;transition:all .2s}
+.metal button[aria-pressed=true]{background:var(--ink);color:#111;border-color:var(--ink)}
+.x{position:absolute;right:16px;top:14px;width:40px;height:40px;border-radius:50%;font-size:24px;transition:background .2s}.x:hover{background:rgba(255,255,255,.1)}
+@media (max-width:700px){.md{grid-template-columns:1fr}.md img{min-height:260px;max-height:300px}}
+.toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,140px);background:var(--ink);color:#111;padding:14px 22px;border-radius:30px;transition:transform .4s;z-index:60;font-size:14px}
+.toast.on{transform:translate(-50%,0)}
+.reveal{opacity:0;transform:translateY(30px);transition:opacity 1s,transform 1s}.reveal.in{opacity:1;transform:none}
+:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}.arch{clip-path:none}.hcopy h1 span i{transform:none}.hcopy p{opacity:1}}
+</style>
+<link rel="canonical" href="https://jewellery-co-soheil.netlify.app/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Jewellery &amp; Co.">
+<meta property="og:title" content="Jewellery &amp; Co. | Website by Soheil Sohrabi">
+<meta property="og:description" content="Luxury jewellery site grown from my Figma hero: filtered collection, metal choice and fitting bookings.">
+<meta property="og:url" content="https://jewellery-co-soheil.netlify.app/">
+<meta property="og:image" content="https://soheilsohrabi.com/assets/og/jewellery-co.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Jewellery &amp; Co. website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Jewellery &amp; Co. | Website by Soheil Sohrabi">
+<meta name="twitter:description" content="Luxury jewellery site grown from my Figma hero: filtered collection, metal choice and fitting bookings.">
+<meta name="twitter:image" content="https://soheilsohrabi.com/assets/og/jewellery-co.jpg">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="logo" href="#top">JEWELLERY &amp; CO.</a>
+  <nav class="nav" aria-label="Main"><a href="#collection">COLLECTION</a><a href="#about">ABOUT</a><a href="#stores">STORES</a><a href="#stores">CONTACT</a></nav>
+  <button class="bagb" id="bagb">BAG (<span id="bn">0</span>)</button>
+</div></header>
+<main id="top">
+<section class="hero">
+  <svg class="thread" viewBox="0 0 40 190" aria-hidden="true"><path d="M2 0C10 70 20 120 38 190" stroke="rgba(255,255,255,.7)" fill="none"/></svg>
+  <div class="arch"><img src="img/f61830064.webp" alt="A woman in a black hat and dark lipstick looks down among leaves" fetchpriority="high"></div>
+  <div class="hcopy">
+    <h1 class="serif"><span><i>Elegant &amp;</i></span><span><i>Luxury</i></span></h1>
+    <p>Remarkable jewellery for the modern woman</p>
+    <a class="cta" href="#collection">SHOP COLLECTION</a>
+  </div>
+  <svg class="spark" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 0c3 26 21 44 50 50-29 6-47 24-50 50-3-26-21-44-50-50 29-6 47-24 50-50z" fill="#fff"/></svg>
+  <svg class="wave" viewBox="0 0 1000 200" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40C200 30 400 90 620 60S900 60 1000 200" stroke="rgba(255,255,255,.8)" fill="none"/></svg>
+  <a class="down" href="#collection" aria-label="Scroll to the collection">&#8595;</a>
+</section>
+
+<section class="pad" id="collection"><div class="wrap">
+  <div class="shead reveal"><div><p class="lab">The collection</p><h2 class="serif">Pieces to keep</h2></div>
+    <div class="tabs" role="group" aria-label="Filter pieces" id="tabs"></div></div>
+  <div class="coll" id="coll"></div>
+</div></section>
+
+<section class="pad" id="about" style="padding-top:40px"><div class="wrap about">
+  <div class="stack reveal"><img class="a" src="img/f61711941.webp" alt="A bride holds two gold wedding bands in her palms" loading="lazy"><img class="b" src="img/f61841958.webp" alt="A woman in a denim jacket wearing silver bangles holds a woven clutch" loading="lazy"></div>
+  <div class="reveal"><p class="lab">Our house</p><h2 class="serif">Made slowly, worn for life</h2>
+    <p>Every piece starts as a drawing on our bench and is cast, set and polished by hand in recycled gold and silver. We make small runs, so each ring and necklace is checked by the person who made it.</p>
+    <p>Bring an old piece and we will reshape it, or book a fitting and we will size your ring while you wait.</p>
+    <div class="nums"><div><b>18k</b><small>RECYCLED GOLD</small></div><div><b>40+</b><small>YEARS AT THE BENCH</small></div><div><b>2 yr</b><small>FREE RESIZING</small></div></div></div>
+</div></section>
+
+<section class="book" id="stores"><div class="wrap bk">
+  <div class="reveal"><p class="lab">Visit us</p><h2 class="serif">Stores &amp; fittings</h2>
+    <ul class="stores"><li><b>Mayfair</b><span>Tue–Sat · 10:00–18:00</span></li><li><b>Covent Garden</b><span>Mon–Sat · 10:00–19:00</span></li><li><b>Edinburgh, New Town</b><span>Wed–Sun · 11:00–17:00</span></li></ul></div>
+  <form class="reveal" id="bf" novalidate>
+    <p class="lab">Book a private fitting</p>
+    <label class="f">Your name<input id="b-name" required autocomplete="name"></label>
+    <div class="row2"><label class="f">Store<select id="b-store"><option>Mayfair</option><option>Covent Garden</option><option>Edinburgh, New Town</option></select></label><label class="f">Date<input type="date" id="b-date" required></label></div>
+    <label class="f">What are you looking for?<select><option>Engagement ring</option><option>Wedding bands</option><option>A gift</option><option>Reshape an old piece</option></select></label>
+    <button class="cta" type="submit">REQUEST FITTING</button>
+  </form>
+</div></section>
+</main>
+<footer><div class="wrap"><span>JEWELLERY &amp; CO.</span><span>Instagram · Pinterest · Newsletter</span>
+  <p class="cr">A portfolio site designed and coded by <a href="https://soheilsohrabi.com" style="color:var(--ink)">Soheil Sohrabi</a>. Nothing is sold. Photos via Wikimedia Commons (CC0): Allef Vinicius, Ben White, Petr Ovralov, Artsy Vibes, Michael Kelly, Zeny Rosalina.</p></div></footer>
+
+<dialog id="md"><div class="md"><img id="m-img" src="" alt=""><div class="mb"><button class="x" id="mx" aria-label="Close">&times;</button><p class="lab" id="m-cat"></p><h3 id="m-name"></h3><p id="m-desc"></p>
+  <div class="metal" role="group" aria-label="Metal"><button aria-pressed="true" data-m="Yellow gold">Yellow gold</button><button aria-pressed="false" data-m="White gold">White gold</button><button aria-pressed="false" data-m="Silver">Silver</button></div>
+  <p class="pr" id="m-price"></p><button class="cta" id="m-add" style="margin-top:26px">ADD TO BAG</button></div></div></dialog>
+<div class="toast" id="toast" role="status"></div>
+<script>
+const I=[
+ {n:'Solitaire Promise',c:'Rings',img:'f61710883',p:1450,d:'A single round stone on a slim band, set low so it sits close to the finger. Worn here with a pearl bracelet.',alt:'A smiling woman shows a slim ring and a pearl bracelet'},
+ {n:'Twin Wedding Bands',c:'Rings',img:'f61734208',p:980,d:'A matching pair of polished bands, cast from the same pour of gold and engraved inside for free.',alt:'Two wedding rings resting on a small succulent'},
+ {n:'Vow Bands',c:'Rings',img:'f61711941',p:860,d:'Light, comfortable everyday bands with a softly rounded edge, made to be worn every day for decades.',alt:'A bride holds two gold rings in her palms'},
+ {n:'Labradorite Drop',c:'Necklaces',img:'f62115165',p:420,d:'A hand-wrapped labradorite pendant that flashes blue and green as it moves, on a fine 45 cm chain.',alt:'A labradorite pendant wrapped in gold wire on black velvet'},
+ {n:'Stacked Bangles',c:'Bracelets',img:'f61841958',p:310,d:'Three thin silver bangles with hammered, engraved and plain finishes, sold as a set to stack.',alt:'Silver bangles on a wrist holding a woven clutch'},
+ {n:'Midnight Hoops',c:'Earrings',img:'f61830064',p:540,d:'Small dark hoops with a polished inside edge that catches the light, light enough to wear all day.',alt:'A woman in a black hat among leaves'}
+];
+const $=s=>document.querySelector(s);let cat='All',cur=null,metal='Yellow gold',bag=+localStorage.getItem('jc.bag')||0;$('#bn').textContent=bag;
+const cats=['All',...new Set(I.map(i=>i.c))];
+$('#tabs').innerHTML=cats.map(c=>`<button class="tab" aria-pressed="${c===cat}" data-c="${c}">${c}</button>`).join('');
+function render(){$('#coll').innerHTML=I.map((x,i)=>[x,i]).filter(([x])=>cat==='All'||x.c===cat).map(([x,i],k)=>`<article class="item" style="animation-delay:${k*80}ms" tabindex="0" role="button" data-i="${i}" aria-label="${x.n}, £${x.p}"><div class="im"><img src="img/${x.img}.webp" alt="${x.alt}" loading="lazy"></div><div class="meta"><div><h3>${x.n}</h3><small>${x.c}</small></div><b>£${x.p.toLocaleString()}</b></div></article>`).join('')}
+render();
+$('#tabs').onclick=e=>{const b=e.target.closest('[data-c]');if(!b)return;cat=b.dataset.c;document.querySelectorAll('.tab').forEach(t=>t.setAttribute('aria-pressed',t===b));render()};
+const price=()=>Math.round(cur.p*(metal==='Silver'?.45:metal==='White gold'?1.05:1));
+function openItem(i){cur=I[i];metal='Yellow gold';$('#m-img').src='img/'+cur.img+'.webp';$('#m-img').alt=cur.alt;$('#m-cat').textContent=cur.c;$('#m-name').textContent=cur.n;$('#m-desc').textContent=cur.d;
+ document.querySelectorAll('.metal button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.m===metal));$('#m-price').textContent='£'+price().toLocaleString();$('#md').showModal()}
+$('#coll').onclick=e=>{const it=e.target.closest('[data-i]');if(it)openItem(+it.dataset.i)};
+$('#coll').onkeydown=e=>{const it=e.target.closest('[data-i]');if(it&&(e.key==='Enter'||e.key===' ')){e.preventDefault();openItem(+it.dataset.i)}};
+document.querySelector('.metal').onclick=e=>{const b=e.target.closest('[data-m]');if(!b)return;metal=b.dataset.m;document.querySelectorAll('.metal button').forEach(x=>x.setAttribute('aria-pressed',x===b));$('#m-price').textContent='£'+price().toLocaleString()};
+$('#mx').onclick=()=>$('#md').close();$('#md').onclick=e=>{if(e.target===$('#md'))$('#md').close()};
+function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('on');clearTimeout(t._t);t._t=setTimeout(()=>t.classList.remove('on'),2800)}
+$('#m-add').onclick=()=>{bag++;localStorage.setItem('jc.bag',bag);$('#bn').textContent=bag;$('#md').close();toast(`${cur.n} in ${metal.toLowerCase()} added to your bag`)};
+$('#bagb').onclick=()=>toast(bag?`${bag} piece${bag>1?'s':''} in your bag. Checkout is off in this demo.`:'Your bag is empty');
+const d=$('#b-date');d.min=new Date(Date.now()+864e5).toISOString().slice(0,10);
+$('#bf').onsubmit=e=>{e.preventDefault();if(!$('#b-name').value.trim()){$('#b-name').focus();return}if(!d.value){d.focus();return}toast(`Fitting requested at ${$('#b-store').value} on ${new Date(d.value).toLocaleDateString('en-GB',{day:'numeric',month:'long'})}. (Demo)`);e.target.reset()};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
