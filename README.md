@@ -1,6 +1,6 @@
 # Jewellery & Co.
 
-Luxury jewellery site grown from my Figma hero: filtered collection, metal choice and fitting bookings.
+Luxury jewellery site grown from a Figma Community hero: filtered collection, metal choice and fitting bookings.
 
 **[Open the live site](https://jewellery-co-soheil.netlify.app)**
 
@@ -8,7 +8,7 @@ Luxury jewellery site grown from my Figma hero: filtered collection, metal choic
 
 ## About
 
-A full site for a jewellery house, grown from my Figma hero: an arched portrait, a thin serif headline, a turning sparkle and a hand-drawn line that draws itself in.
+A full site for a jewellery house, grown from a Figma Community hero: an arched portrait, a thin serif headline, a turning sparkle and a hand-drawn line that draws itself in.
 
 Below it, the collection can be filtered by type, each piece opens with a choice of metal and its price, and visitors can book a private fitting at one of three stores.
 
@@ -21,7 +21,7 @@ Below it, the collection can be filtered by type, each piece opens with a choice
 
 ## Built with
 
-HTML, CSS, JavaScript (designed in Figma)
+HTML, CSS, JavaScript (from a Figma Community design)
 
 ## Run it on your computer
 
@@ -37,6 +37,10 @@ npx serve .
 |---|---|
 | `img/` | images |
 | `index.html` | the page |
+
+## Design credit
+
+Design: [Jewellery Shop | Hero Section](https://www.figma.com/community/file/1027526668960377861) by **Nickelfox Design**, from Figma Community, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changed and turned into a working site in code.
 
 ## Author
 
